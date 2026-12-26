@@ -43,6 +43,16 @@ function toBook(r) {
   return b;
 }
 
+// Joins age groups that follow each other: "0-2, 3-5, 6-8" becomes "0–8"
+function ageRange(ages) {
+  const out = [];
+  for (const [from, to] of ages.map((a) => a.match(/\d+/g).map(Number)).sort((a, b) => a[0] - b[0])) {
+    const last = out[out.length - 1];
+    if (last && from <= last[1] + 1) last[1] = Math.max(last[1], to); else out.push([from, to]);
+  }
+  return out.map((r) => r.join('–')).join(', ');
+}
+
 const FIRST = 8; // books shown before "Show all"
 let books = [], hits = [];
 const FILTERS = { concept: (b) => b.concepts, age: (b) => b.ages, format: (b) => b.formats, genre: (b) => b.genres, author: (b) => b.authors, year: (b) => [b.decade] };
@@ -55,7 +65,7 @@ function item(b) {
   } else li.append(blank());
   txt.append(el('h3', b.title), el('p', b.by, 'doc'), el('p', [b.publisher, b.year].filter(Boolean).join(' · '), 'pl'), el('p', b.desc, 'desc'));
   const dl = el('dl');
-  for (const [k, v] of [['Concepts', b.concepts.join(', ')], ['Ages', b.ages.map((a) => a.replace(/^Ages /, '').replace('-', '–')).join(', ')], ['Format', b.formats.join(', ')], ['Genre', b.genres.join(', ')]]) if (v) dl.append(el('dt', k), el('dd', v));
+  for (const [k, v] of [['Concepts', b.concepts.join(', ')], ['Ages', ageRange(b.ages)], ['Format', b.formats.join(', ')], ['Genre', b.genres.join(', ')]]) if (v) dl.append(el('dt', k), el('dd', v));
   txt.append(dl); li.append(txt);
   return li;
 }
