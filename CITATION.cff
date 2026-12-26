@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this database, please cite it."
+type: dataset
+title: "Children's Books Advancing Complexity Thinking"
+authors:
+  - name: "Complexity Group"
+license: GPL-3.0-only
+date-released: 2026-12-26
+url: "https://complexity-group.github.io/database-children-books-advancing-complexity-thinking/"
+repository-code: "https://github.com/Complexity-Group/database-children-books-advancing-complexity-thinking"
