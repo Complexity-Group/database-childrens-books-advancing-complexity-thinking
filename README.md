@@ -16,6 +16,7 @@ Complexity-based children's books are standardized into a Google Sheets database
 | `index.html`, `app.js`, `styles.css` | The live page. No outside libraries. The Newsreader and Manrope typefaces are built in ([SIL Open Font License 1.1](https://openfontlicense.org)). |
 | `data/childrens_books.csv` | The database, copied from the "Database of Children Books Advancing Complexity Thinking" Google Sheet on December 26, 2026 |
 | `search` | The original search tool, made for embedding in Squarespace |
+| `team/` | Photos of the development team, shown on the live page |
 | `CITATION.cff` | Citation details |
 | `LICENSE` | GNU General Public License v3.0 |
 
@@ -39,6 +40,12 @@ Book covers come from the Google Drive links in the `Book Cover Link` column, so
 - JavaScript
 - PapaParse (`search` only)
 
+## Database Development Team
+
+**Principal Investigator:** [Dr. Tetiana Sotnik](https://www.linkedin.com/in/tetiana-sotnik-465567207/)
+
+**Developers:** [Skyler Chan](https://www.linkedin.com/in/skylernchan/), [Viola Shao](https://www.linkedin.com/in/viola-shao/)
+
 ## How to cite
 
 > Complexity Group. (2026). *Children's Books Advancing Complexity Thinking* [Database]. https://complexity-group.github.io/database-childrens-books-advancing-complexity-thinking/
@@ -49,4 +56,4 @@ During the preparation of this page, Complexity Group used Claude (Claude Opus 5
 
 ## License
 
-GNU General Public License v3.0 only (SPDX: `GPL-3.0-only`). See `LICENSE`. The license does not cover the books or their covers, which belong to their publishers, or the built-in typefaces.
+GNU General Public License v3.0 only (SPDX: `GPL-3.0-only`). See `LICENSE`. The license does not cover the books or their covers, which belong to their publishers, the team photos, or the built-in typefaces.
