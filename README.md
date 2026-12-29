@@ -1,22 +1,23 @@
 # Children's Books Advancing Complexity Thinking
 
-**Live page:** https://www.complexitykids.org/books.html (the page moved there; the earlier address leads to it)
+**Live page:** https://complexitykids.org/books.html (the page moved there; the earlier address leads to it)
 
 A centralized, Google Sheets-based database of children's books in the Complexity Kids Program that align with complexity thinking, with a client-side search and filter tool. It runs on the page above and can also be embedded in a Squarespace website.
 
 **The platform enables users to:** search the selected children's books, and filter them by concept, audience, format, genre, author and year published.
 
 ## How it works
-Complexity-based children's books are standardized into a Google Sheets database. Each row represents one book. Checkbox columns named `Concept: ...`, `Audience: ...`, `Format: ...` and `Genre: ...` support filtering. The live page reads the published sheet each time it opens and lists books only after a visitor types a word or picks a filter. If the sheet cannot be read, the page uses the saved copy in `data/`.
+Complexity-based children's books are standardized into a Google Sheets database. Each row represents one book. Checkbox columns named `Concept: ...`, `Audience: ...`, `Format: ...` and `Genre: ...` support filtering. The live page reads the published sheet each time it opens. If the sheet cannot be read, the page uses a saved copy.
 
 ## Files
 
 | File | Contents |
 |---|---|
-| `index.html`, `app.js`, `styles.css` | The live page. No outside libraries. The Newsreader and Manrope typefaces are built in ([SIL Open Font License 1.1](https://openfontlicense.org)). |
-| `data/childrens_books.csv` | The database, copied from the "Database of Children Books Advancing Complexity Thinking" Google Sheet on December 26, 2026 |
+| `index.html` | Leads visitors to the live page, whose code is in the Complexity Kids website |
+| `app.js`, `styles.css` | The earlier page. No outside libraries. The Newsreader and Manrope typefaces are built in ([SIL Open Font License 1.1](https://openfontlicense.org)). |
+| `data/childrens_books.csv` | A saved copy of the database, made from the "Database of Children Books Advancing Complexity Thinking" Google Sheet on December 26, 2026 |
 | `search` | The original search tool, made for embedding in Squarespace |
-| `team/` | Photos of the development team, shown on the live page |
+| `team/` | Photos of the development team |
 | `CITATION.cff` | Citation details |
 | `LICENSE` | GNU General Public License v3.0 |
 
@@ -48,7 +49,7 @@ Book covers come from the Google Drive links in the `Book Cover Link` column, so
 
 ## How to cite
 
-> Complexity Group. (2026). *Children's Books Advancing Complexity Thinking* [Database]. https://www.complexitygroup.org/database-childrens-books-advancing-complexity-thinking/
+> Complexity Kids. (2026). *Children's Books Advancing Complexity Thinking* [Database]. https://complexitykids.org/books.html
 
 ## Research methods disclosure
 
