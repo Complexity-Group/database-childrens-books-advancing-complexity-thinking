@@ -48,7 +48,7 @@ Book covers come from the Google Drive links in the `Book Cover Link` column, so
 
 ## How to cite
 
-> Complexity Group. (2026). *Children's Books Advancing Complexity Thinking* [Database]. https://complexity-group.github.io/database-childrens-books-advancing-complexity-thinking/
+> Complexity Group. (2026). *Children's Books Advancing Complexity Thinking* [Database]. https://www.complexitygroup.org/database-childrens-books-advancing-complexity-thinking/
 
 ## Research methods disclosure
 
