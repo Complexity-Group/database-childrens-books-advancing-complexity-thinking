@@ -1,6 +1,6 @@
 # Children's Books Advancing Complexity Thinking
 
-**Live page:** https://complexity-group.github.io/database-childrens-books-advancing-complexity-thinking/
+**Live page:** https://www.complexitygroup.org/database-childrens-books-advancing-complexity-thinking/
 
 A centralized, Google Sheets-based database of children's books in the Complexity Kids Program that align with complexity thinking, with a client-side search and filter tool. It runs on the page above and can also be embedded in a Squarespace website.
 
@@ -48,7 +48,7 @@ Book covers come from the Google Drive links in the `Book Cover Link` column, so
 
 ## How to cite
 
-> Complexity Group. (2026). *Children's Books Advancing Complexity Thinking* [Database]. https://complexity-group.github.io/database-childrens-books-advancing-complexity-thinking/
+> Complexity Group. (2026). *Children's Books Advancing Complexity Thinking* [Database]. https://www.complexitygroup.org/database-childrens-books-advancing-complexity-thinking/
 
 ## Research methods disclosure
 
