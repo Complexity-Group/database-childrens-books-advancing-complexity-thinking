@@ -3,8 +3,8 @@ message: "If you use this database, please cite it."
 type: dataset
 title: "Children's Books Advancing Complexity Thinking"
 authors:
-  - name: "Complexity Group"
+  - name: "Complexity Kids"
 license: GPL-3.0-only
 date-released: 2026-12-26
-url: "https://www.complexitygroup.org/database-childrens-books-advancing-complexity-thinking/"
+url: "https://complexitykids.org/books.html"
 repository-code: "https://github.com/Complexity-Group/database-childrens-books-advancing-complexity-thinking"
