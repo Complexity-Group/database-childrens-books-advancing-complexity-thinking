@@ -53,7 +53,7 @@ Book covers come from the Google Drive links in the `Book Cover Link` column, so
 
 ## Research methods disclosure
 
-During the preparation of this page, Complexity Group used Claude (Claude Opus 5.6, Anthropic) to assist with designing the page layout, writing the HTML, CSS and JavaScript code, and drafting the explanatory text. After using this tool, Complexity Group reviewed, edited, and validated all code and outputs and takes full responsibility for the final product.
+Complexity Kids used Claude (Opus 5.6, Anthropic) to create the current 2.0 version of the database and webpage.
 
 ## License
 
